@@ -1,0 +1,5 @@
+Visita Saltos del Petrohué;Naturaleza;20000
+Ascenso Volcán Osorno;Aventura;38000
+Recorrido Frutillar Histórico;Cultural;15000
+Kayak en Lago Llanquihue;Aventura;27000
+Tour Panorámico Puerto Varas;Naturaleza;32000
